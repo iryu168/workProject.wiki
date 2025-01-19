@@ -1,4 +1,5 @@
-（‘
+## 源代码
+（`
 $scope.uploadFile = function(){
 let checkFlag = true;
 let filesList= $('#fileInput') [0].files; 
@@ -95,12 +96,12 @@ return errorMessageList;
 
 }
 
-’）
+`）
 
 修改方案：
 
 
-（‘
+（`
 $scope.uploadFile = function(){
 let checkFlag = true;
 let filesList= $('#fileInput') [0].files; 
@@ -202,4 +203,4 @@ reader.readAsText(file,"utf-8");
 
 }
 
-’）
+`）
