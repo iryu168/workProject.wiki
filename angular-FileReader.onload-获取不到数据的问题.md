@@ -1,6 +1,5 @@
 ## 源代码
-（`
-$scope.uploadFile = function(){
+（` $scope.uploadFile = function(){
 let checkFlag = true;
 let filesList= $('#fileInput') [0].files; 
 console.log(filesList);
